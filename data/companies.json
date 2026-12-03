@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T05:38:52Z",
+  "last_updated": "2026-12-03T10:04:46Z",
   "companies": [
     {
       "name": "XtalPi",
@@ -446,11 +446,11 @@
       "funding": "$100M+ total \u2014 $73M Series B (Nov 2024), led by IVP. Previous investors: Index Ventures, Kindred Capital.",
       "stage": "series-b",
       "needs_review": true,
-      "review_headline": "Trump claims funding to Israel ending in 2026 as merger of Israeli\u2013US armies looms - thecradle.co",
-      "review_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeVVyVEdnN01rNkZuaGV0N0dfN1dFQm40WTAyemFXZ01jQVByZzYxaGRSOW44OGhuZWMwRndmYWdfcHFiaWQtbW5IOE1PUGRRTGRsSHFYREtCd3FzQmFhZkJXZ1Q0NHRETENfUWlLQS1OQksxbm9nRmJMZG5LM2FHdmF5U080aGwxY25xcjZKOE1rQ0ZQWDI2Y0hRN0dQbUFobVprZENoeE5Kb3pnTFhkSEtn?oc=5",
+      "review_headline": "[Exclusive] Samsung redraws its semiconductor investment map: Reconfiguring Giheung, its 'cradle,' and accelerating expansion in Pyeongtaek, Yongin and the U.S. - \ud30c\uc774\ub0b8\uc15c\ub274\uc2a4",
+      "review_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aQVU5NnpYd1Vyd01XZXJUckt2ODFJb1BKd0NSU2pVRTYzbzd4VWFVWHJ2NGVMc01OSEVMSXpZaFVUVk5qdlFrOTR0RmNDNXBVSnB5S2VBZWk?oc=5",
       "proposed_funding": "",
       "proposed_stage": "",
-      "found_at": "2026-11-09T18:37:16Z"
+      "found_at": "2026-12-03T10:03:09Z"
     },
     {
       "name": "Deep Genomics",
@@ -643,12 +643,12 @@
       "name": "Qubit Pharmaceuticals",
       "funding": "~$20M total \u2014 Series A. Joint US-French venture.",
       "stage": "series-a",
-      "needs_review": false,
-      "review_headline": "",
-      "review_url": "",
+      "needs_review": true,
+      "review_headline": "Qubit Pharmaceuticals shuts down after failing to secure funding - European Biotechnology Magazine",
+      "review_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc0hrRGU3aVVHRWg1M29OaDNmRUJnSllWLWt2cHJnam9VMDctMENDNi1ubDlKN053cl83THhVSU94YklacFNhVTVzcWszbU5uOHJoUW9KQ3pZX3ZvUEJGRXYxMnp4Q255dkd0ZkpOYVlkN1I0d2dRWHhTQmlfUy1rZU1oR25JQjgydThqTTBxWS15QWtEOFpPWERmcVdkSjRlNDBqLVVvSmpnTUtSU24tOV93?oc=5",
       "proposed_funding": "",
       "proposed_stage": "",
-      "found_at": ""
+      "found_at": "2026-12-03T10:03:46Z"
     },
     {
       "name": "Recursion Pharmaceuticals",
@@ -974,11 +974,11 @@
       "funding": "$81B",
       "stage": "public",
       "needs_review": true,
-      "review_headline": "Anthropic research raises questions about security of post-quantum encryption - Nextgov/FCW",
-      "review_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcnAxcUhvTHdkTF9icnh5LVBTMEh0bWZDUFhDWUV3aHh1RlZ6WlFsNi1qRHZlVHNxdXZBaXZRZ2Zoakx0S2FQdFl1R3hZbFEyOHpnaEE2QUFseHVqbFNpUlhYOUVXZXhZc25iamdHdmxHSzNqWk9MQXVhSjJLTnZnOFBwUzJ1QVlQcDlhSjFVMF85c2Zhc2laQ1d2ZklySG5TSkVpQWpuUzRvSEN0Uk5ySldvajJxQndTUkhqaWhEZHVTNW85T3dJ?oc=5",
+      "review_headline": "Anthropic says mathematical find raises questions about some forms of post-quantum encryption - Reuters",
+      "review_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEhXMEl2bXhsTnFxbTRrQ3JQblZBN0Q2ODI5VDFCa0g5Yll4bzZhNUhUT0VvTmh0ZDJsMUV4RDVmU2pLNlZvdHRWZDJqOVJXNHJnWi1RT1FHRzV5VWx2WS0wTGdkem5sVXp4ZVRlNERaQ0pMM29NZWVWVzJtd0FYel9ydHU2V0FjQ1phbjJJeVczWlU4TnNfSEY4R19TYlRJZklYZEJDeXRkNGJyLVpJUzVFbS1pMENXS1liVVJPM3lGTjM1ZWc?oc=5",
       "proposed_funding": "",
       "proposed_stage": "",
-      "found_at": "2026-12-02T05:38:35Z"
+      "found_at": "2026-12-03T10:04:26Z"
     },
     {
       "name": "Google DeepMind",
@@ -1018,11 +1018,11 @@
       "funding": "$30B",
       "stage": "public",
       "needs_review": true,
-      "review_headline": "OpenAI Raises 2026 Cash Burn Projection by 80% to $45 Billion - PYMNTS.com",
-      "review_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdWRpQndhQ1JhbEdmOVI1ZnpHcHM3TURLSW9WWDhmNFJHY1czOF9HekpHN0RQa0dZQU50dFlkeG5GS0VzOW5EVW5xMFU0Q0lhRzRXdkRBa2tqLXRYYnlOT1R1dkYxMGM1TVRfS09DRS03N1dtWlM2eGFqZFpsNFg1elpHR3YxQlhHZFZZcWtyYWZ0d2hKT1hIWWI5TGkyR2U5M2k5TnhCdnUtV1A4ellEN0tpMWRLcXdCLVd1YmxVd2hPY250?oc=5",
-      "proposed_funding": "$45B",
+      "review_headline": "OpenAI Reportedly Reduces Funding Target to $20 Billion as Investors Reassess $1.25 Trillion Valuation - Yahoo Finance",
+      "review_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQamplTm1PXzFKSkVXd0RZdEE3VzlUTnFuM3lsdWNmaXZpaDZPak5fbU5PSVN3YnpWNHk5S1NoekJCX3NObnRObUtsamJPYldud0dJVHRRbGZiSExIY0dSUENiakt6WEpmdVhSVnZoVUpQY1dvVXFJMGwwNEpFeGdSaGh4SnpGakF3WGNDMTlJbFhGNU9MejZVaTVEOER5TGVyQnYwTERCcw?oc=5",
+      "proposed_funding": "$20B",
       "proposed_stage": "",
-      "found_at": "2026-12-02T05:38:35Z"
+      "found_at": "2026-12-03T10:04:26Z"
     },
     {
       "name": "Sakana AI",
