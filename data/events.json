@@ -1,6 +1,6 @@
 [
   {
-    "name": "NeurIPS 2026 \u2014 ML for Biology Workshop",
+    "name": "NeurIPS 2026 — ML for Biology Workshop",
     "date": "2026-12-05",
     "end_date": "2026-12-06",
     "location": "TBC",
@@ -13,7 +13,71 @@
       "computational"
     ],
     "virtual": false,
-    "description": "Annual machine learning for biology workshop co-located with NeurIPS \u2014 a key venue for AI \u00d7 biology research presentations.",
+    "description": "Annual machine learning for biology workshop co-located with NeurIPS — a key venue for AI × biology research presentations.",
     "auto": false
+  },
+  {
+    "name": "Hire Your AI Assistant in 2 Hours",
+    "date": "2026-12-09",
+    "end_date": "2026-12-09",
+    "location": "Boston, MA, USA",
+    "url": "pk32u4ha",
+    "type": "meetup",
+    "tags": [
+      "AI",
+      "biology"
+    ],
+    "virtual": false,
+    "description": "",
+    "source": "luma",
+    "auto": true
+  },
+  {
+    "name": "Capital Raising Day 2",
+    "date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "location": "Boston, MA, USA",
+    "url": "fd5ksrn3",
+    "type": "meetup",
+    "tags": [
+      "AI",
+      "biology"
+    ],
+    "virtual": false,
+    "description": "",
+    "source": "luma",
+    "auto": true
+  },
+  {
+    "name": "Advanced RealTalk Ai Workshop",
+    "date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "location": "Boston, MA, USA",
+    "url": "s6yqz6a3",
+    "type": "meetup",
+    "tags": [
+      "AI",
+      "biology"
+    ],
+    "virtual": false,
+    "description": "",
+    "source": "luma",
+    "auto": true
+  },
+  {
+    "name": "2nd Annual Women's Holiday Social Fundraiser",
+    "date": "2026-12-18",
+    "end_date": "2026-12-18",
+    "location": "Boston, MA, USA",
+    "url": "z3gocb5c",
+    "type": "meetup",
+    "tags": [
+      "AI",
+      "biology"
+    ],
+    "virtual": false,
+    "description": "",
+    "source": "luma",
+    "auto": true
   }
 ]
