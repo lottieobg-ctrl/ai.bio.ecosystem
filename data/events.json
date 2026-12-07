@@ -1,22 +1,5 @@
 [
   {
-    "name": "NeurIPS 2026 — ML for Biology Workshop",
-    "date": "2026-12-05",
-    "end_date": "2026-12-06",
-    "location": "TBC",
-    "url": "https://neurips.cc",
-    "type": "workshop",
-    "tags": [
-      "machine learning",
-      "AI",
-      "biology",
-      "computational"
-    ],
-    "virtual": false,
-    "description": "Annual machine learning for biology workshop co-located with NeurIPS — a key venue for AI × biology research presentations.",
-    "auto": false
-  },
-  {
     "name": "AI Cyber Alliance Meetup: DC",
     "date": "2026-12-08",
     "end_date": "2026-12-09",
