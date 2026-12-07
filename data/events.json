@@ -17,11 +17,91 @@
     "auto": false
   },
   {
+    "name": "AI Cyber Alliance Meetup: DC",
+    "date": "2026-12-08",
+    "end_date": "2026-12-09",
+    "location": "Boston, MA, USA",
+    "url": "aicyber-a7xxrd7q",
+    "type": "meetup",
+    "tags": [
+      "AI",
+      "biology"
+    ],
+    "virtual": false,
+    "description": "",
+    "source": "luma",
+    "auto": true
+  },
+  {
     "name": "Hire Your AI Assistant in 2 Hours",
     "date": "2026-12-09",
     "end_date": "2026-12-09",
     "location": "Boston, MA, USA",
     "url": "pk32u4ha",
+    "type": "meetup",
+    "tags": [
+      "AI",
+      "biology"
+    ],
+    "virtual": false,
+    "description": "",
+    "source": "luma",
+    "auto": true
+  },
+  {
+    "name": "AI Agents from Scratch: Build a Multi-Agent AI System",
+    "date": "2026-12-09",
+    "end_date": "2026-12-10",
+    "location": "Boston, MA, USA",
+    "url": "aibuild-2kzo",
+    "type": "meetup",
+    "tags": [
+      "AI",
+      "biology"
+    ],
+    "virtual": false,
+    "description": "",
+    "source": "luma",
+    "auto": true
+  },
+  {
+    "name": "Moving Fast with AI Evals | 3rd Washington DC Meetup",
+    "date": "2026-12-09",
+    "end_date": "2026-12-10",
+    "location": "Boston, MA, USA",
+    "url": "ttt-3rd-washington",
+    "type": "meetup",
+    "tags": [
+      "AI",
+      "biology"
+    ],
+    "virtual": false,
+    "description": "",
+    "source": "luma",
+    "auto": true
+  },
+  {
+    "name": "AI Builders Washington DC",
+    "date": "2026-12-10",
+    "end_date": "2026-12-11",
+    "location": "Boston, MA, USA",
+    "url": "dc-dec10",
+    "type": "meetup",
+    "tags": [
+      "AI",
+      "biology"
+    ],
+    "virtual": false,
+    "description": "",
+    "source": "luma",
+    "auto": true
+  },
+  {
+    "name": "Accelerate AI Demo & Discussion",
+    "date": "2026-12-11",
+    "end_date": "2026-12-11",
+    "location": "Boston, MA, USA",
+    "url": "gzqi5yba",
     "type": "meetup",
     "tags": [
       "AI",
