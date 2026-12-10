@@ -1,37 +1,5 @@
 [
   {
-    "name": "AI Cyber Alliance Meetup: DC",
-    "date": "2026-12-08",
-    "end_date": "2026-12-09",
-    "location": "Boston, MA, USA",
-    "url": "aicyber-a7xxrd7q",
-    "type": "meetup",
-    "tags": [
-      "AI",
-      "biology"
-    ],
-    "virtual": false,
-    "description": "",
-    "source": "luma",
-    "auto": true
-  },
-  {
-    "name": "Hire Your AI Assistant in 2 Hours",
-    "date": "2026-12-09",
-    "end_date": "2026-12-09",
-    "location": "Boston, MA, USA",
-    "url": "pk32u4ha",
-    "type": "meetup",
-    "tags": [
-      "AI",
-      "biology"
-    ],
-    "virtual": false,
-    "description": "",
-    "source": "luma",
-    "auto": true
-  },
-  {
     "name": "AI Agents from Scratch: Build a Multi-Agent AI System",
     "date": "2026-12-09",
     "end_date": "2026-12-10",
@@ -133,6 +101,54 @@
     "end_date": "2026-12-18",
     "location": "Boston, MA, USA",
     "url": "z3gocb5c",
+    "type": "meetup",
+    "tags": [
+      "AI",
+      "biology"
+    ],
+    "virtual": false,
+    "description": "",
+    "source": "luma",
+    "auto": true
+  },
+  {
+    "name": "Feyre's Paint & Sip",
+    "date": "2027-01-10",
+    "end_date": "2027-01-10",
+    "location": "Boston, MA, USA",
+    "url": "2o9fo52r",
+    "type": "meetup",
+    "tags": [
+      "AI",
+      "biology"
+    ],
+    "virtual": false,
+    "description": "",
+    "source": "luma",
+    "auto": true
+  },
+  {
+    "name": "ASU Video to Embodied AI Hackathon",
+    "date": "2027-01-30",
+    "end_date": "2027-01-31",
+    "location": "Boston, MA, USA",
+    "url": "asu-video-to-physical-ai-hackathon-jan-2027",
+    "type": "meetup",
+    "tags": [
+      "AI",
+      "biology"
+    ],
+    "virtual": false,
+    "description": "",
+    "source": "luma",
+    "auto": true
+  },
+  {
+    "name": "Phoenix Physical AI Workshop",
+    "date": "2027-02-03",
+    "end_date": "2027-02-03",
+    "location": "Boston, MA, USA",
+    "url": "phoenix-physical-ai-workshop-feb-2027",
     "type": "meetup",
     "tags": [
       "AI",
