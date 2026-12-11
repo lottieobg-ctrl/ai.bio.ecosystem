@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T23:19:16Z",
+  "last_updated": "2026-12-11T01:23:34Z",
   "companies": [
     {
       "name": "XtalPi",
@@ -302,12 +302,12 @@
       "name": "Latent Labs",
       "funding": "~$50M total \u2014 Series A.",
       "stage": "series-a",
-      "needs_review": false,
-      "review_headline": "",
-      "review_url": "",
-      "proposed_funding": "",
+      "needs_review": true,
+      "review_headline": "DeepMind veterans' Latent Labs lands AbbVie deal, reveals $75M raised - Dealroom",
+      "review_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcWNLc2NxaFdNdldzaENQckNCWDV6T1kwUG1UclByVHZHY2NHQm5HbWNvUnhGdFAwOTRlUjN2cXVIaXp3Wngtd2FrNlRTRE9IVVplZWMzempDVzJnUjRzWEFDT3p0V3FJemZZaGpWakhFSXQzSUlHaW1NOGE1QV83Z1UzSk5KOGxrSEhZRzZNbHhsY3pHMEVpMnBESG1VT2Vnb3c?oc=5",
+      "proposed_funding": "$75M",
       "proposed_stage": "",
-      "found_at": ""
+      "found_at": "2026-12-11T01:21:36Z"
     },
     {
       "name": "Goodfire",
@@ -974,11 +974,11 @@
       "funding": "$81B",
       "stage": "public",
       "needs_review": true,
-      "review_headline": "Anthropic IPO: Valuation, Timeline and Investment Options - SmartAsset",
-      "review_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5YzhtQzBCZUJMdFh6eXJCaFNlTlpvenBOS25EbWRsN1IxYWZmTmFfTXRnNlZaQUtQVEZmU0pmbWtCUmRtcU4tcnFCMFFpa1dvRHd6dGRvR3pfZw?oc=5",
+      "review_headline": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch - Reuters",
+      "review_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
       "proposed_funding": "",
-      "proposed_stage": "public",
-      "found_at": "2026-12-09T23:18:58Z"
+      "proposed_stage": "",
+      "found_at": "2026-12-11T01:23:16Z"
     },
     {
       "name": "Google DeepMind",
@@ -1029,11 +1029,11 @@
       "funding": "~$30M total \u2014 Series A. Backed by Lux Capital, NTT Docomo Ventures.",
       "stage": "series-a",
       "needs_review": true,
-      "review_headline": "Sakana AI Targets Record Japanese IPO, Seeking to Top Mercari's 2018 Benchmark - Businesskorea",
-      "review_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vc3RpeXdoU1BEWkRNbExhMk9YdFNMUFBfamJpSjRZaWlkZFMwRGFZMjhVU2FIeXZ1VFZDSXFpaFBpY2J5RERKZ2dxUGZycHNUWWJaWDE1Vi1ESkc0TUNfQWduNGtocVZWX3ZfVldyNm1HOHUy?oc=5",
+      "review_headline": "Japan's Sakana AI Eyes 2027 IPO With Record Valuation - Seoul Economic Daily",
+      "review_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVE1QdkRDS0xJS25zVlJvc294WE5hYl91M1ktNGt2Z0pzUG5nWUdUcXpfcWVDbWdTUElXQUZTc0JDR1MzM1l5RVRTMG9RbGhJYUwwTGVNYlZOLWtCdE9iUmVGQU42QkxMc0VFSm9VSHowbFBOTGw2eFhnZXBEX05OYl9OMkxCWWFhbkhYODdkUkE4ZXVzUGlZ?oc=5",
       "proposed_funding": "",
       "proposed_stage": "public",
-      "found_at": "2026-11-10T16:20:52Z"
+      "found_at": "2026-12-11T01:23:19Z"
     },
     {
       "name": "Radical Numerics",
@@ -1183,11 +1183,11 @@
       "funding": "$310M",
       "stage": "series-c",
       "needs_review": true,
-      "review_headline": "Syncona NAV rises as Beacon breakthrough boosts valuation - Sharecast.com",
-      "review_url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQMm9lZEtsV2VudTBxWWR3U1E2LTMtWDRsYWNkQjByUW5sU1VQWTJIamxtc1ZrOG1JOTZydGJTVzg0dE5UVldicS1wal92VU9oSUVoOXBjR2VwWXZ6VWIxVEV0OXJFTF9ZbUJ1TUJ5S1FwT283MjNjMWRYbTJZRF9aeDYxVEFEeG5aM05RQTM3eWtCeElreTlWRGg0THJsa2xUY2FvUnR6empQTVJTMkI2NUNHTldkdmpMMnFlZncyWUtsbWNVcWpTeURNRnRZSERwYU5hbWlFLTdpSTIxWnBqOE5HMFcwcXZkV1BROVdWblhoS3ZXcnJIZmF6SWUxX0E3aDM2UzdwS0p1bkk0R3ZSRVJFbmhyMFlfc1A1QnpDTE9mZTJIM1NDX2dlQnU2blpEWk1VQjNpUUU?oc=5",
+      "review_headline": "Saba Capital Management Raises Combined Voting Interest in Syncona Limited (SYNC) to 17.17% - kalkine.co.uk",
+      "review_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRHhsU0o4UkpSQVM5OGRBUjJfMWJ1Zm9ydTQtN3BDZEFWQ0pxcE9tUnJ1dEcxWUZ0aUN3V29mZkdUUDBIUjkyNGI3cGI1Wk1lRHZZekxuaERTdXBEM2tGMlRhdHBGbzU5NzNwalVxbHNIQ29qTXp4amJOUUFKR08xZXZYOE9wR0s3M1FRNmlQemU5NEdlVldQTDlqOUo4YmdkVDJnOVUtbHB1b3dhSV9FcWhNZHdQQ1VQNUd5S093dVBfNVZmdkNB?oc=5",
       "proposed_funding": "",
       "proposed_stage": "",
-      "found_at": "2026-12-06T16:58:13Z"
+      "found_at": "2026-12-11T01:23:19Z"
     },
     {
       "name": "Biotech TV",
