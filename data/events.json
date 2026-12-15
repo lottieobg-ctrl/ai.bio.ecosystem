@@ -1,58 +1,10 @@
 [
   {
-    "name": "AI Agents from Scratch: Build a Multi-Agent AI System",
-    "date": "2026-12-09",
-    "end_date": "2026-12-10",
+    "name": "Thinking or Predicting? How AI Actually Works",
+    "date": "2026-12-15",
+    "end_date": "2026-12-15",
     "location": "Boston, MA, USA",
-    "url": "aibuild-2kzo",
-    "type": "meetup",
-    "tags": [
-      "AI",
-      "biology"
-    ],
-    "virtual": false,
-    "description": "",
-    "source": "luma",
-    "auto": true
-  },
-  {
-    "name": "Moving Fast with AI Evals | 3rd Washington DC Meetup",
-    "date": "2026-12-09",
-    "end_date": "2026-12-10",
-    "location": "Boston, MA, USA",
-    "url": "ttt-3rd-washington",
-    "type": "meetup",
-    "tags": [
-      "AI",
-      "biology"
-    ],
-    "virtual": false,
-    "description": "",
-    "source": "luma",
-    "auto": true
-  },
-  {
-    "name": "AI Builders Washington DC",
-    "date": "2026-12-10",
-    "end_date": "2026-12-11",
-    "location": "Boston, MA, USA",
-    "url": "dc-dec10",
-    "type": "meetup",
-    "tags": [
-      "AI",
-      "biology"
-    ],
-    "virtual": false,
-    "description": "",
-    "source": "luma",
-    "auto": true
-  },
-  {
-    "name": "Accelerate AI Demo & Discussion",
-    "date": "2026-12-11",
-    "end_date": "2026-12-11",
-    "location": "Boston, MA, USA",
-    "url": "gzqi5yba",
+    "url": "wu2bhia9",
     "type": "meetup",
     "tags": [
       "AI",
@@ -85,6 +37,22 @@
     "end_date": "2026-12-16",
     "location": "Boston, MA, USA",
     "url": "s6yqz6a3",
+    "type": "meetup",
+    "tags": [
+      "AI",
+      "biology"
+    ],
+    "virtual": false,
+    "description": "",
+    "source": "luma",
+    "auto": true
+  },
+  {
+    "name": "AI-Powered Women DC Holiday Connect",
+    "date": "2026-12-16",
+    "end_date": "2026-12-17",
+    "location": "Boston, MA, USA",
+    "url": "mac956pm",
     "type": "meetup",
     "tags": [
       "AI",
