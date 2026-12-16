@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T03:39:01Z",
+  "last_updated": "2026-12-16T18:49:20Z",
   "companies": [
     {
       "name": "XtalPi",
@@ -314,11 +314,11 @@
       "funding": "$209M total \u2014 $7M seed (Aug 2024) \u00b7 $50M Series A (Apr 2025) \u00b7 $150M Series B (Feb 2026). Valuation: $1.25B.",
       "stage": "series-b",
       "needs_review": true,
-      "review_headline": "Goodfire, one of OpenAI\u2019s safety auditors, raises $200M at $2.1B valuation - TechCrunch",
-      "review_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZmI5Vkh5NjdXaUtKazAtN3RBbzRYcmhtWkZLcHU5S0ZjdmpUNDdkSnprR1pIN3g2NVFnMFdKN0lmVzk1ZlFpeUNaSEN5VlBtd0hVVl9VNFZJZXpvZ2lOWG1wMUpxaENSb2dOQ1VCUnpvY2phYldhUWZLZzNFd2VZUnFCQlRhQ0dXYm5vd1dqbEdFY1B1ajRwRU5uN1pJUEdYNXlTR0JRaw?oc=5",
+      "review_headline": "Goodfire bags $200M in funding to help frontier labs understand their AI model\u2019s behavior - SiliconANGLE",
+      "review_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkRhU2x4QVFEWlVQdmhTd1hhZW1PQjBNcGZVWENsaTg0eWtIUHQ3Y0FXRzItdjBFODdLbE5FQVI4bzRwYTcwSHlTSC1zTElxUFZVNkgtR2pGSG10YmlWYnlRX2VBWTVocjg0eUNueVdUdl84TUFLdENfX2pjZ2g0aDg0MlVWWDEtQ0dIbU9ab2hLOWdfb2hXZXFQOXZUQkNOQWxINTNfaWZ0MEVTTFlGQ21VWEdkNVUyUVhFWldWSFpqQQ?oc=5",
       "proposed_funding": "$200M",
       "proposed_stage": "",
-      "found_at": "2026-12-16T03:37:03Z"
+      "found_at": "2026-12-16T18:47:28Z"
     },
     {
       "name": "Generate:Biomedicines",
@@ -511,12 +511,12 @@
       "name": "Healx",
       "funding": "~$105M total \u2014 Series C. Backed by Cambridge Enterprise, DCVC.",
       "stage": "series-c",
-      "needs_review": false,
-      "review_headline": "",
-      "review_url": "",
+      "needs_review": true,
+      "review_headline": "Healx - 2026 Funding Rounds & List of Investors - Tracxn",
+      "review_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMnlWN19jRGlGTEs2aTNmQjY3VzV0TEQ0d296eWN3d2RHVTY1MjRWNFUtMkFMQXN3MTVIZTAxNjZQbTl3bzk2NHhkUlpGQjV3bmRwS2pqUkV2NnAxWmtXLWVSOEhfM3MzVTNQTUV5cGJLWFlRaUhDcHBjZXNoTWFiai13STV1eG5oXzNvdHJRWUlLLUJqMVM0MDJMVGcycEVZU3JZNE96dw?oc=5",
       "proposed_funding": "",
       "proposed_stage": "",
-      "found_at": ""
+      "found_at": "2026-12-16T18:48:06Z"
     },
     {
       "name": "Iktos",
@@ -611,11 +611,11 @@
       "funding": "$312M",
       "stage": "series-b",
       "needs_review": true,
-      "review_headline": "L\u2019Or\u00e9al\u2019s venture fund, Weiss deepen bets on Korea\u2019s OliX with \uffe645 bil. investment - Korea Biomedical Review",
-      "review_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFRE4zQ3lpalU3Z1hXMlBEczRaakl6N0U5dGlvUlVTbFpoSzV2WFdneUZ6bjBOd0UyVVJ1akVaVDB0TVRVbUNMUDFtbHFGdjNwODhVRjB2bmdPcDNCLWdPRXFoOWpFVWdmSG1IeWRR0gFyQVVfeXFMTmRqeE1DM00taUwzV0xPVkVyelYwcXZaRUJ3S25ZdlpjM29yeUM1dmQwdlJkMEhnZ1BtVUZDQ0RMbFdVNm1PUUdJZEZKdUZGeGlBS0lBRmd5MWhoeVBaLU1mZHlQWTBKaFRWUktfcjEwWGZR?oc=5",
+      "review_headline": "RNAi Drug Developer Olix Raises USD 34M From L'Or\u00e9al's BOLD and Weiss Asset Management - Wowtale",
+      "review_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOdHF3Q0lTQXNrdHJkZG5PNlh3YVJVcU01Z2FOTUFCajNvLWNxMjFZOWRLbC10WDlGYTNiR3lTcTBSTXlSUTBsazFlRm5LWVg0X2M0?oc=5",
       "proposed_funding": "",
       "proposed_stage": "",
-      "found_at": "2026-12-16T03:37:58Z"
+      "found_at": "2026-12-16T18:48:20Z"
     },
     {
       "name": "Pathos AI",
@@ -707,14 +707,14 @@
     },
     {
       "name": "Terray Therapeutics",
-      "funding": "~$125M total \u2014 Series B. Backed by NVentures, Andreessen Horowitz.",
-      "stage": "series-b",
-      "needs_review": false,
-      "review_headline": "",
-      "review_url": "",
-      "proposed_funding": "",
-      "proposed_stage": "",
-      "found_at": ""
+      "funding": "$157M",
+      "stage": "series-c",
+      "needs_review": true,
+      "review_headline": "Terray Therapeutics Raises $157 Million in Series C Financing - citybiz",
+      "review_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNmQwNWZOaERmS0dqdnI0Ym9qWVJrRXVUTDlxS1V5N1RlM3JjWS1lRzVqMklUZE0yZThPVmhneER2YXlYazNVU01yb3hEenhFMUVVZk5JWjZiSGhKa01wRGdfS2xqM3R1TGlFbzUxdUxhLXRKMkdtbnhfR3pXV3hZSF84UDUwckNUNFU4czIwdW1kbmQ2UlNXU2NxSVBYWVFl?oc=5",
+      "proposed_funding": "$157M",
+      "proposed_stage": "series-c",
+      "found_at": "2026-12-16T18:48:32Z"
     },
     {
       "name": "WhiteLab Genomics",
@@ -952,11 +952,11 @@
       "funding": "$2M",
       "stage": "public",
       "needs_review": true,
-      "review_headline": "Why Investors Are Questioning Tempus AI, Inc. (TEM)\u2019s Premium Valuation - Yahoo Finance",
-      "review_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd21QVXQ5MXF3YVctQllQTy1ySFFZZ1BXdXIzaTU4SzloV09JVE1xNHNybGtoQURKam5tM0liRjFjaGk4ekRuVl9DbFdDa0l5SVM0Q3ZTTFB2Y3I1TXVhbC0tNHBQdHplN1k5V21RN2gzbTAzUzVwenRhZG9sNVl1UDZTWnh3blJobWd3THB3U2FJcnZrTHFpdmxVR2dDNGE4X1E?oc=5",
+      "review_headline": "Tempus AI: A High-Risk Growth Investment With Compelling Upside Potential (NASDAQ:TEM) - Seeking Alpha",
+      "review_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRHY5RFBlbDZKREk3N01OSlRzVjNhV2pBdi1kYWtJQmhDWkUxc042S0UzVWctNW9nZ1VWNThGbE13UjNYU1M3ZlRNcFVNVEFaT08wUFpOM0tvdXYxSW1aSjVKMGxLSy1YREtNQTNJblFYbFkyZk9OUGw2czkxa2dqSkhPS1hQd0FLUnRoSGVNZ2c3WDNDeU9uLVhMTGdMZUNZNnNuTGdvNkR3eXpMYWloYW1qaw?oc=5",
       "proposed_funding": "",
       "proposed_stage": "",
-      "found_at": "2026-12-08T20:13:08Z"
+      "found_at": "2026-12-16T18:49:02Z"
     },
     {
       "name": "Verily Health",
@@ -974,11 +974,11 @@
       "funding": "$81B",
       "stage": "public",
       "needs_review": true,
-      "review_headline": "Anthropic's Pledge Raises a Bigger Question: Who Defines the Public Good? - Tech Policy Press",
-      "review_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOU04SWdraWxZUmVDOS14c2RwcjgwbnAzdjN4RzE2WnhtaE5GUkJMZmFhMWpLOW1WUm55Tm90WDVmSkt0SW82WWhkVk95RUt5LUxHd2FGOUVPcDhVQi1neWdaMjhONlBUTUN3ZDhQXy1iVlJyMUduV0swYU5XYUZfSVVvU0hyWTM3bG11TlQtVmZLdmpoQlFCQ0JUT2ZTV1ZOZFE?oc=5",
+      "review_headline": "Here's What a $5,000 Investment in Anthropic Stock Will Be Worth by the End of 2027 - Nasdaq",
+      "review_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX2RramFuQl9vX0ZRbUczTDNSM1pHZUEtWVFvdTVoenptLUNNeTE2TkVIRmlDU2VkTUVja21FbWVwaDVnZTE4WmNVZzhnTDliSWM3elZOMzRZOGt4cVl3THVjcElRbGsxWXJxMTJkOG9XVXNocmd5NVpnSWVDakI1b01hdW9fb0NpOGFDS09lX09yTzQ3VjJLRkdJaVJGZw?oc=5",
       "proposed_funding": "",
-      "proposed_stage": "public",
-      "found_at": "2026-12-16T03:38:44Z"
+      "proposed_stage": "",
+      "found_at": "2026-12-16T18:49:03Z"
     },
     {
       "name": "Google DeepMind",
