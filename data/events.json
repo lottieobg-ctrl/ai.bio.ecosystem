@@ -1,53 +1,5 @@
 [
   {
-    "name": "Thinking or Predicting? How AI Actually Works",
-    "date": "2026-12-15",
-    "end_date": "2026-12-15",
-    "location": "Boston, MA, USA",
-    "url": "wu2bhia9",
-    "type": "meetup",
-    "tags": [
-      "AI",
-      "biology"
-    ],
-    "virtual": false,
-    "description": "",
-    "source": "luma",
-    "auto": true
-  },
-  {
-    "name": "Capital Raising Day 2",
-    "date": "2026-12-16",
-    "end_date": "2026-12-16",
-    "location": "Boston, MA, USA",
-    "url": "fd5ksrn3",
-    "type": "meetup",
-    "tags": [
-      "AI",
-      "biology"
-    ],
-    "virtual": false,
-    "description": "",
-    "source": "luma",
-    "auto": true
-  },
-  {
-    "name": "Advanced RealTalk Ai Workshop",
-    "date": "2026-12-16",
-    "end_date": "2026-12-16",
-    "location": "Boston, MA, USA",
-    "url": "s6yqz6a3",
-    "type": "meetup",
-    "tags": [
-      "AI",
-      "biology"
-    ],
-    "virtual": false,
-    "description": "",
-    "source": "luma",
-    "auto": true
-  },
-  {
     "name": "AI-Powered Women DC Holiday Connect",
     "date": "2026-12-16",
     "end_date": "2026-12-17",
@@ -69,6 +21,22 @@
     "end_date": "2026-12-18",
     "location": "Boston, MA, USA",
     "url": "z3gocb5c",
+    "type": "meetup",
+    "tags": [
+      "AI",
+      "biology"
+    ],
+    "virtual": false,
+    "description": "",
+    "source": "luma",
+    "auto": true
+  },
+  {
+    "name": "Tech Community Meetup · Arizona Crypto & Blockchain Builders",
+    "date": "2026-12-24",
+    "end_date": "2026-12-24",
+    "location": "Boston, MA, USA",
+    "url": "3jpdbyu2",
     "type": "meetup",
     "tags": [
       "AI",
@@ -117,6 +85,38 @@
     "end_date": "2027-02-03",
     "location": "Boston, MA, USA",
     "url": "phoenix-physical-ai-workshop-feb-2027",
+    "type": "meetup",
+    "tags": [
+      "AI",
+      "biology"
+    ],
+    "virtual": false,
+    "description": "",
+    "source": "luma",
+    "auto": true
+  },
+  {
+    "name": "Core Specialty 2027 Waste Management Cocktail Party",
+    "date": "2027-02-10",
+    "end_date": "2027-02-11",
+    "location": "Boston, MA, USA",
+    "url": "noepjeqp",
+    "type": "meetup",
+    "tags": [
+      "AI",
+      "biology"
+    ],
+    "virtual": false,
+    "description": "",
+    "source": "luma",
+    "auto": true
+  },
+  {
+    "name": "Courtside In Phoenix: Nexus Sports & Entertainment Mixer",
+    "date": "2027-02-20",
+    "end_date": "2027-02-20",
+    "location": "Boston, MA, USA",
+    "url": "cqn9u9ws",
     "type": "meetup",
     "tags": [
       "AI",
