@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T15:00:53Z",
+  "last_updated": "2026-12-18T14:52:22Z",
   "companies": [
     {
       "name": "XtalPi",
@@ -358,11 +358,11 @@
       "funding": "Public (Nasdaq: ABSI). Raised ~$200M pre-IPO.",
       "stage": "public",
       "needs_review": true,
-      "review_headline": "Guggenheim raises Absci stock price target to $19 on trial data - Investing.com Nigeria",
-      "review_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjFLeXlhNzZQTkdjOUJSRU9vaHVhbzN2akNGSjF6VGloSno3ajlINnpPTnV4Zk10Y0hHUzRyQXdicFg3TzRicUFYUWxZbFhEcWlGajFNZ0VVeTRBS0l3Yjl5YWJnNFloY1AtTjQtS18zUnZ6dV9naVFXYldpNHJ2M0d6WUpqeFhXSWZ5YTFFazZzUGY3YU9nNGNNZTBQSmwwS1RRMEJ0WW5BTjhaTEZ0anhjaVpZRG9VV3J3Yk5maG4?oc=5",
+      "review_headline": "BTIG maintains Absci at Buy, raises price target to $19 from $16 - TradingView",
+      "review_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOenhvMGR0U0IwT295UkFFSzA0Z1NhSXBfT2xPX0dBLXdqU3FwanBjMjdRYnRIem1ZNjY0Q0prWXQ2Zl9SNTFMZFVBdlFDeWdBTkZYeW5XZTgxYVlQTGdjX3VKX0lRQjhsWHlvQk9mc1FVbkdyUVpfMzN6UGhTdFQtaGZ0Z25iR3VSOHAzcWU5QTgzdDg5a3RWT3RJNFhxTkk4MkNyVS1UQ3dNYjUwOVM4dWFJazZOM0tOeHFUY1R1Q08?oc=5",
       "proposed_funding": "",
       "proposed_stage": "",
-      "found_at": "2026-12-17T14:59:05Z"
+      "found_at": "2026-12-18T14:50:36Z"
     },
     {
       "name": "Aignostics",
@@ -773,14 +773,14 @@
     },
     {
       "name": "Edison Scientific",
-      "funding": "Undisclosed / early stage.",
+      "funding": "$70M",
       "stage": "seed",
-      "needs_review": false,
-      "review_headline": "",
-      "review_url": "",
-      "proposed_funding": "",
-      "proposed_stage": "",
-      "found_at": ""
+      "needs_review": true,
+      "review_headline": "Edison Scientific Raises $70M Seed to Build AI Scientists for Drug Discovery - Wowtale",
+      "review_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tQTZpRG1kcnkzZnBKcXBTeVVOc0d0cWM1THFpQUd0bVpvZW1kYnRHTjNKd3pBd2JYQkE1Mk5mcGlua3NlZWtDSlBORzNvU0p4UXY4?oc=5",
+      "proposed_funding": "$70M",
+      "proposed_stage": "seed",
+      "found_at": "2026-12-18T14:51:45Z"
     },
     {
       "name": "PacBio",
@@ -974,11 +974,11 @@
       "funding": "$81B",
       "stage": "public",
       "needs_review": true,
-      "review_headline": "Prediction: A $10,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 - The Motley Fool",
-      "review_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeGZMcXFDTlJ5djRoaEpzdHJac1g1N2N6aGZ5LUJoTklHNm1WOTA4UENUTFp1aXMtRWRVMlVOSzJqQXVxOFFYclZtNHd0cTNZQVd1QnlzaF9fVWIwU2puZUdxVjdaS2RRcUExQjdHVGh1ZUpMZllJR3RCUUtsYVB2ZDRKVUVQRlpobFRoZUFWN09pd010cGg3bzFyS0VaSl94amdIZjB2TXV2cWlzZ2RzcG11SEdVZDNDemFlRkVRLVo4ZTV4ZTV1Rlp1c3pnMWw1c05BVjI3cmE?oc=5",
+      "review_headline": "Here's What a $5,000 Investment in Anthropic Stock Will Be Worth by the End of 2027 - Nasdaq",
+      "review_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX2RramFuQl9vX0ZRbUczTDNSM1pHZUEtWVFvdTVoenptLUNNeTE2TkVIRmlDU2VkTUVja21FbWVwaDVnZTE4WmNVZzhnTDliSWM3elZOMzRZOGt4cVl3THVjcElRbGsxWXJxMTJkOG9XVXNocmd5NVpnSWVDakI1b01hdW9fb0NpOGFDS09lX09yTzQ3VjJLRkdJaVJGZw?oc=5",
       "proposed_funding": "",
       "proposed_stage": "",
-      "found_at": "2026-12-17T15:00:35Z"
+      "found_at": "2026-12-18T14:52:05Z"
     },
     {
       "name": "Google DeepMind",
