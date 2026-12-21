@@ -1,37 +1,5 @@
 [
   {
-    "name": "AI-Powered Women DC Holiday Connect",
-    "date": "2026-12-16",
-    "end_date": "2026-12-17",
-    "location": "Boston, MA, USA",
-    "url": "mac956pm",
-    "type": "meetup",
-    "tags": [
-      "AI",
-      "biology"
-    ],
-    "virtual": false,
-    "description": "",
-    "source": "luma",
-    "auto": true
-  },
-  {
-    "name": "2nd Annual Women's Holiday Social Fundraiser",
-    "date": "2026-12-18",
-    "end_date": "2026-12-18",
-    "location": "Boston, MA, USA",
-    "url": "z3gocb5c",
-    "type": "meetup",
-    "tags": [
-      "AI",
-      "biology"
-    ],
-    "virtual": false,
-    "description": "",
-    "source": "luma",
-    "auto": true
-  },
-  {
     "name": "Tech Community Meetup · Arizona Crypto & Blockchain Builders",
     "date": "2026-12-24",
     "end_date": "2026-12-24",
