@@ -1,6 +1,6 @@
 [
   {
-    "name": "Tech Community Meetup \u00b7 Arizona Crypto & Blockchain Builders",
+    "name": "Tech Community Meetup · Arizona Crypto & Blockchain Builders",
     "date": "2026-12-24",
     "end_date": "2026-12-24",
     "location": "Boston, MA, USA",
@@ -21,6 +21,22 @@
     "end_date": "2027-01-10",
     "location": "Boston, MA, USA",
     "url": "2o9fo52r",
+    "type": "meetup",
+    "tags": [
+      "AI",
+      "biology"
+    ],
+    "virtual": false,
+    "description": "",
+    "source": "luma",
+    "auto": true
+  },
+  {
+    "name": "How we actually use AI",
+    "date": "2027-01-22",
+    "end_date": "2027-01-22",
+    "location": "Boston, MA, USA",
+    "url": "e19r4m5m",
     "type": "meetup",
     "tags": [
       "AI",
