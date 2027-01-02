@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T16:32:36Z",
+  "last_updated": "2027-01-02T15:16:20Z",
   "companies": [
     {
       "name": "XtalPi",
@@ -311,14 +311,14 @@
     },
     {
       "name": "Goodfire",
-      "funding": "$209M total \u2014 $7M seed (Aug 2024) \u00b7 $50M Series A (Apr 2025) \u00b7 $150M Series B (Feb 2026). Valuation: $1.25B.",
-      "stage": "series-b",
+      "funding": "$200M",
+      "stage": "series-c",
       "needs_review": true,
-      "review_headline": "Exclusive / Goodfire raises $200 million in bid to finally understand AI - Semafor",
-      "review_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTjlRS2NmOGRRazRTZ243WUQ2QmQ2XzgySXlRQWZHYnFadzBuRXdnRzBHZTFlWHBCUmhJZFZXSzZGblVTNGpmVUxTeUFWMFZtQjRQbFkzSDBtdDIxYkNBWGJHWnVoUHNHRTZRY01DaFA0N04zYk82UEwybzJXVmR4eU1RclBzOElLVVJlM2ZMYlZSOVNrS21HT2pHalZTSllLWEp6NQ?oc=5",
+      "review_headline": "Goodfire raises $200M Series C at $2.1B to decode how AI thinks - Dealroom",
+      "review_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONGRueS1JUGx6a204OHl1ZU1oblJNXzdoWjN6UHNBaDF3VXZJa0FZcE9udVZqazh0dWo3ZnRtQ2FBa3ZwdzVvMmlPdE5vNFVFcElGeDFJRXNvcTZiOUxfMEhpQmFJRnptYTA2aDFtdlEydUdNdjVBM1VGaFJYSnZ2SXBGUGNzWGVFVkFmcXZCQmhZS0FQNjNWRE5SMA?oc=5",
       "proposed_funding": "$200M",
-      "proposed_stage": "",
-      "found_at": "2026-12-30T16:18:08Z"
+      "proposed_stage": "series-c",
+      "found_at": "2027-01-02T15:14:28Z"
     },
     {
       "name": "Generate:Biomedicines",
@@ -1018,11 +1018,11 @@
       "funding": "$30B",
       "stage": "public",
       "needs_review": true,
-      "review_headline": "OpenAI\u2019s $20B Raise: $11B In, $9B Due by Year-End - shattered.io",
-      "review_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb1BDN0U2eXA4X0RFaFVfNnA5dDZKYVVVTW8yRDh5MloyZEhvX2xjR1FGeGMxRjZ3VDlZMVJ3cEdBOUh1MU5hdG5mT1FsOGkyRW1kekwydEFIX24xY0JqU1p5bHFzSENWWEViTlJQNEh2YnQ1ZG1yWGh0YUwxRzhEVlZzZGpkdk1IN2t4bmtQRTFvdVlrNHNYd1MyT2lNSi1BOWdvbS1R?oc=5",
-      "proposed_funding": "$20B",
+      "review_headline": "Oracle's $15.7bn Broadcom Loan Raises Questions Over OpenAI's AI Infrastructure Expansion - Distilled Post",
+      "review_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNXkxVUUxSzhKaGFtWVZBWmp5bTYtV2RXUGdyb3ZFZFBtVGZZanBDWllzZXdPWjRLbU1XbjhvaEthUkFPVElLemRCYW1CRldyNTZPNWNwQTUybFdhZG94SEM3aDNldFM0a0FmSjhkbDk4M1pacEdHYkM4TW9HdVBSZmpkZkN0aEVxdjZRSnc3VFV5T1kzdVhrT3VsOUlXTHQ0b2ZaVnltZ3V6QWZONTBlTi10WDZmNGYzV0ZYUFdn?oc=5",
+      "proposed_funding": "",
       "proposed_stage": "",
-      "found_at": "2027-01-01T16:32:08Z"
+      "found_at": "2027-01-02T15:15:54Z"
     },
     {
       "name": "Sakana AI",
